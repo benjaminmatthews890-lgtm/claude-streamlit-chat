@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Secrets — all variants to prevent typos leaking keys
+.env
+.env.local
+.env.production
+.env.development
+.en
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
